@@ -1,0 +1,563 @@
+/* ============================================================
+   Grand Café de Demo — huisstijl
+   Flessengroen, messing, crème. Warm en klassiek, geen tech.
+   Mobile-first: ontworpen op 375px, breekpunten op 768/1440.
+   ============================================================ */
+
+:root {
+  --groen: #1E3A2F;
+  --groen-donker: #162B23;
+  --goud: #C9A227;
+  --goud-licht: #E3C766;
+  --creme: #F5F0E6;
+  --creme-donker: #EAE2D2;
+  --bruin: #3B2F23;
+  --bruin-zacht: #6B5D4B;
+  --wit: #FFFDF8;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --schaduw: 0 2px 12px rgba(30, 42, 35, 0.14);
+  --duimbalk-hoogte: 64px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+
+body {
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--bruin);
+  background: var(--creme);
+  padding-bottom: var(--duimbalk-hoogte); /* ruimte voor de duimbalk */
+}
+
+h1, h2, h3 { font-family: var(--serif); color: var(--groen); font-weight: 600; }
+
+a { color: var(--groen); }
+
+button { font-family: var(--sans); cursor: pointer; }
+
+/* ===== Navigatie ===== */
+.site-kop {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  background: var(--groen);
+  color: var(--creme);
+}
+
+.logo {
+  font-family: var(--serif);
+  font-size: 20px;
+  color: var(--creme);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.logo em { color: var(--goud-licht); font-style: italic; }
+
+.site-nav { display: none; }
+
+/* ===== Knoppen ===== */
+.knop {
+  display: inline-block;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+}
+.knop-goud { background: var(--goud); color: var(--groen-donker); }
+.knop-goud:active { background: var(--goud-licht); }
+.knop-groen { background: var(--groen); color: var(--creme); width: 100%; }
+.knop-omlijnd { border: 1.5px solid var(--creme); color: var(--creme); background: transparent; }
+.knop.klein { padding: 10px 16px; width: auto; }
+
+/* ===== Hero ===== */
+.hero { position: relative; background: var(--groen-donker); }
+
+.foto-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  background:
+    linear-gradient(160deg, rgba(30, 58, 47, 0.92), rgba(59, 47, 35, 0.88)),
+    repeating-linear-gradient(45deg, transparent 0 12px, rgba(201, 162, 39, 0.06) 12px 24px);
+  color: rgba(245, 240, 230, 0.65);
+  font-size: 13px;
+  font-style: italic;
+  border: 1px dashed rgba(201, 162, 39, 0.4);
+}
+
+.hero-foto { position: absolute; inset: 0; border: none; align-items: flex-end; padding-bottom: 10px; }
+.hero-foto span { font-size: 11px; opacity: 0.55; max-width: 480px; }
+
+.hero-inhoud {
+  position: relative;
+  padding: 72px 24px 64px;
+  text-align: center;
+  color: var(--creme);
+  animation: hero-in 0.9s ease-out both; /* de éne subtiele animatie */
+}
+
+@keyframes hero-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-inhoud { animation: none; }
+  html { scroll-behavior: auto; }
+}
+
+.hero-boventitel {
+  font-family: var(--serif);
+  font-size: 18px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--goud-licht);
+}
+
+.hero h1 { font-size: 56px; line-height: 1.1; color: var(--creme); font-weight: 700; }
+
+.hero-tagline { margin: 12px auto 28px; font-size: 18px; max-width: 320px; }
+
+.hero-knoppen { display: flex; flex-direction: column; gap: 12px; max-width: 320px; margin: 0 auto; }
+
+/* ===== Secties ===== */
+.sectie { padding: 48px 20px; }
+.sectie-binnen { max-width: 1100px; margin: 0 auto; }
+.sectie-binnen.smal { max-width: 560px; }
+.sectie h2 { font-size: 32px; margin-bottom: 8px; }
+.sectie-intro { color: var(--bruin-zacht); margin-bottom: 28px; }
+.sectie-groen { background: var(--groen); }
+.sectie-groen h2, .sectie-groen .sectie-intro { color: var(--creme); }
+.sectie-creme { background: var(--creme-donker); }
+
+/* ===== De kaart ===== */
+.kaart-kolommen { display: grid; gap: 36px; }
+
+.kaart-groep h3 {
+  font-size: 24px;
+  border-bottom: 2px solid var(--goud);
+  padding-bottom: 6px;
+  margin-bottom: 4px;
+}
+.kaart-subtitel { font-size: 14px; color: var(--bruin-zacht); margin-bottom: 8px; }
+
+.kaart-lijst { list-style: none; }
+.kaart-lijst li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px dotted rgba(107, 93, 75, 0.35);
+}
+.gerecht { display: flex; flex-direction: column; }
+.gerecht-naam { font-weight: 600; }
+.gerecht-omschrijving { font-size: 14px; color: var(--bruin-zacht); }
+.gerecht-prijs { font-weight: 600; white-space: nowrap; }
+.gerecht-prijs::before { content: "€ "; font-weight: 400; color: var(--bruin-zacht); }
+
+.label-v, .label-gv {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 10px;
+  vertical-align: 2px;
+}
+.label-v { background: rgba(30, 58, 47, 0.12); color: var(--groen); }
+.label-gv { background: rgba(201, 162, 39, 0.22); color: #7A6212; }
+
+/* ===== Boekingswidget ===== */
+.boeking-widget {
+  background: var(--wit);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--schaduw);
+}
+
+.stappen {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+  margin-bottom: 20px;
+  font-size: 12px;
+}
+.stappen li {
+  flex: 1;
+  text-align: center;
+  padding: 6px 2px;
+  border-bottom: 3px solid var(--creme-donker);
+  color: var(--bruin-zacht);
+}
+.stappen li.actief { border-color: var(--goud); color: var(--bruin); font-weight: 700; }
+.stappen li.klaar { border-color: var(--groen); color: var(--groen); }
+
+.widget-vraag { font-size: 20px; margin-bottom: 16px; }
+.vraag-sub { font-family: var(--sans); font-size: 14px; color: var(--bruin-zacht); font-weight: 400; }
+
+.knop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.knop-grid.personen { grid-template-columns: repeat(3, 1fr); }
+
+.keuzeknop {
+  min-height: 52px; /* ruime duimknoppen */
+  padding: 8px 6px;
+  border: 1.5px solid var(--creme-donker);
+  border-radius: 8px;
+  background: var(--wit);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--bruin);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.25;
+}
+.keuzeknop:not(:disabled):hover { border-color: var(--goud); }
+.keuzeknop:not(:disabled):active { background: var(--creme); }
+.keuzeknop:disabled { opacity: 0.45; cursor: not-allowed; }
+.keuzeknop.gekozen { border-color: var(--groen); background: var(--creme); }
+.knop-sub { font-size: 11px; font-weight: 400; color: var(--bruin-zacht); }
+
+.terugknop {
+  margin-top: 16px;
+  background: none;
+  border: none;
+  color: var(--bruin-zacht);
+  font-size: 15px;
+  text-decoration: underline;
+  padding: 8px 0;
+}
+
+.samenvatting-regel { font-weight: 600; margin-bottom: 16px; color: var(--groen); }
+
+#boeking-form label { display: block; font-weight: 600; margin: 12px 0 4px; }
+#boeking-form input, .chat-formulier input {
+  width: 100%;
+  padding: 13px 14px;
+  font-size: 16px; /* voorkomt inzoomen op iOS */
+  border: 1.5px solid var(--creme-donker);
+  border-radius: 8px;
+  background: var(--wit);
+  color: var(--bruin);
+}
+#boeking-form input:focus, .chat-formulier input:focus { outline: 2px solid var(--goud); border-color: var(--goud); }
+#boeking-form .knop { margin-top: 18px; }
+
+.veld-fout { color: #A03A2A; font-size: 14px; margin-top: 8px; }
+
+.widget-bericht p { margin-bottom: 16px; }
+.widget-bericht .knop { width: 100%; }
+
+/* Bevestiging + SMS-preview */
+.bevestiging { text-align: center; }
+.bevestiging-vink {
+  width: 56px; height: 56px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: var(--groen);
+  color: var(--goud-licht);
+  font-size: 30px;
+  line-height: 56px;
+}
+.bevestiging h3 { font-size: 24px; margin-bottom: 8px; }
+
+.sms-preview { margin-top: 20px; text-align: left; }
+.sms-label { font-size: 14px; font-weight: 600; color: var(--bruin-zacht); margin-bottom: 8px; }
+.sms-bubbel {
+  background: var(--creme);
+  border: 1px solid var(--creme-donker);
+  border-radius: 14px 14px 14px 4px;
+  padding: 12px 14px;
+  font-size: 15px;
+}
+.sms-herinnering { display: block; font-size: 14px; color: var(--bruin-zacht); margin-top: 10px; }
+
+.reserveren-noot { margin-top: 20px; text-align: center; color: var(--creme); }
+.reserveren-noot a { color: var(--goud-licht); font-weight: 600; }
+
+/* ===== Praktisch ===== */
+.praktisch-kolommen { display: grid; gap: 28px; }
+.praktisch-blok h3 { font-size: 20px; margin-bottom: 8px; }
+.praktisch-blok p { margin-bottom: 8px; }
+.tijden-rij { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px dotted rgba(107, 93, 75, 0.3); }
+.tijden-noot { margin-top: 10px; font-size: 14px; color: var(--bruin-zacht); }
+
+/* ===== Over ons ===== */
+.over-ons { display: grid; gap: 24px; }
+.over-foto { min-height: 180px; border-radius: 10px; }
+.over-ons p { max-width: 560px; }
+
+/* ===== Footer ===== */
+.site-voet {
+  background: var(--groen-donker);
+  color: rgba(245, 240, 230, 0.85);
+  text-align: center;
+  padding: 32px 20px 40px;
+  font-size: 14px;
+  position: relative;
+}
+.site-voet a { color: var(--goud-licht); }
+.voet-naam { margin-bottom: 10px; }
+.voet-hostly { font-style: italic; opacity: 0.8; }
+
+.reset-knop {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(245, 240, 230, 0.25);
+  background: transparent;
+  color: rgba(245, 240, 230, 0.5);
+  font-size: 16px;
+}
+.reset-knop:hover { color: var(--goud-licht); border-color: var(--goud-licht); }
+
+.demo-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--duimbalk-hoogte) + 16px);
+  transform: translateX(-50%) translateY(8px);
+  background: var(--bruin);
+  color: var(--creme);
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;
+  z-index: 70;
+  white-space: nowrap;
+}
+.demo-toast.zichtbaar { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ===== Sticky duimbalk (mobiel) ===== */
+.duimbalk {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 50;
+  display: flex;
+  height: var(--duimbalk-hoogte);
+  background: var(--groen);
+  border-top: 1px solid rgba(201, 162, 39, 0.4);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.duimbalk a {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: var(--creme);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+.duimbalk a:active { background: var(--groen-donker); }
+.duim-icoon { font-size: 20px; line-height: 1; }
+
+/* ===== Digitale gastheer ===== */
+.gastheer-toggle {
+  position: fixed;
+  right: 14px;
+  bottom: calc(var(--duimbalk-hoogte) + 14px);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 28px;
+  background: var(--goud);
+  color: var(--groen-donker);
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: var(--schaduw);
+}
+.gastheer-toggle .toggle-dicht { display: none; }
+.gastheer-toggle.open .toggle-dicht { display: inline; }
+.gastheer-toggle.open .toggle-open, .gastheer-toggle.open .toggle-tekst { display: none; }
+.gastheer-toggle.open { border-radius: 50%; width: 48px; height: 48px; padding: 0; justify-content: center; }
+
+.gastheer-paneel {
+  position: fixed;
+  right: 0; left: 0;
+  bottom: 0;
+  z-index: 55;
+  display: none;
+  flex-direction: column;
+  height: min(78vh, 640px);
+  background: var(--wit);
+  border-radius: 16px 16px 0 0;
+  box-shadow: 0 -4px 24px rgba(30, 42, 35, 0.25);
+  overflow: hidden;
+}
+.gastheer-paneel.open { display: flex; }
+
+.gastheer-kop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: var(--groen);
+  color: var(--creme);
+}
+.gastheer-kop strong { font-family: var(--serif); font-size: 18px; display: block; }
+.gastheer-status { font-size: 12px; opacity: 0.75; }
+.gastheer-kop button { background: none; border: none; color: var(--creme); font-size: 18px; padding: 6px 8px; }
+
+.gastheer-berichten {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--creme);
+}
+
+.chat-bericht {
+  max-width: 85%;
+  padding: 10px 14px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.chat-bericht.gastheer {
+  align-self: flex-start;
+  background: var(--wit);
+  border: 1px solid var(--creme-donker);
+  border-radius: 14px 14px 14px 4px;
+}
+.chat-bericht.gast {
+  align-self: flex-end;
+  background: var(--groen);
+  color: var(--creme);
+  border-radius: 14px 14px 4px 14px;
+}
+.chat-bericht a { font-weight: 600; }
+.sms-bubbel.in-chat { margin-top: 10px; background: var(--creme); }
+.chat-bericht .sms-herinnering { margin-top: 8px; font-size: 13px; }
+
+.chat-knoppen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-self: flex-start;
+  max-width: 95%;
+}
+.chat-knoppen .keuzeknop { min-height: 44px; padding: 6px 12px; font-size: 14px; }
+.chat-knoppen.scrollbaar { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; padding-bottom: 4px; }
+.chat-knoppen.scrollbaar .keuzeknop { flex: 0 0 auto; }
+
+.chat-formulier {
+  align-self: flex-start;
+  width: 85%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--wit);
+  border: 1px solid var(--creme-donker);
+  border-radius: 12px;
+  padding: 12px;
+}
+.chat-formulier .knop.klein { width: 100%; }
+
+.gastheer-chips {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 10px 12px 4px;
+  background: var(--wit);
+}
+.chat-chip {
+  flex: 0 0 auto;
+  padding: 8px 14px;
+  border: 1px solid var(--creme-donker);
+  border-radius: 18px;
+  background: var(--creme);
+  font-size: 13px;
+  color: var(--bruin);
+}
+.chat-chip:active { background: var(--creme-donker); }
+
+.gastheer-form {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: var(--wit);
+}
+.gastheer-form input {
+  flex: 1;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 1.5px solid var(--creme-donker);
+  border-radius: 22px;
+  background: var(--creme);
+  color: var(--bruin);
+}
+.gastheer-form input:focus { outline: 2px solid var(--goud); }
+.gastheer-form button {
+  width: 46px;
+  border: none;
+  border-radius: 50%;
+  background: var(--groen);
+  color: var(--goud-licht);
+  font-size: 17px;
+}
+
+/* ===== Tablet: 768px ===== */
+@media (min-width: 768px) {
+  body { font-size: 17px; padding-bottom: 0; }
+
+  .site-kop { padding: 14px 32px; }
+  .site-nav { display: flex; gap: 24px; align-items: center; }
+  .site-nav a { color: var(--creme); text-decoration: none; font-size: 15px; }
+  .site-nav a:hover { color: var(--goud-licht); }
+  .nav-bel { font-weight: 700; color: var(--goud-licht) !important; }
+
+  .duimbalk { display: none; }
+
+  .hero-inhoud { padding: 120px 32px 110px; }
+  .hero h1 { font-size: 76px; }
+  .hero-knoppen { flex-direction: row; max-width: none; justify-content: center; }
+
+  .sectie { padding: 72px 32px; }
+  .kaart-kolommen { grid-template-columns: 1fr 1fr; gap: 40px 56px; }
+  .praktisch-kolommen { grid-template-columns: repeat(3, 1fr); }
+  .over-ons { grid-template-columns: 1fr 1fr; align-items: center; }
+  .over-foto { min-height: 260px; }
+
+  .knop-grid { grid-template-columns: repeat(4, 1fr); }
+  .knop-grid.personen { grid-template-columns: repeat(5, 1fr); }
+
+  .gastheer-toggle { bottom: 20px; right: 20px; }
+  .gastheer-paneel {
+    left: auto;
+    right: 20px;
+    bottom: 84px;
+    width: 400px;
+    height: min(70vh, 620px);
+    border-radius: 16px;
+  }
+  .demo-toast { bottom: 24px; }
+}
+
+/* ===== Desktop: 1440px ===== */
+@media (min-width: 1440px) {
+  .hero h1 { font-size: 92px; }
+  .sectie { padding: 88px 32px; }
+}
