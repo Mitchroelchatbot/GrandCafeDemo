@@ -176,14 +176,14 @@ const BookingWidget = (() => {
     if (stap === "9plus") {
       html = `<div class="widget-bericht">
         <h3 class="widget-vraag">Gezellig, met een heel gezelschap!</h3>
-        <p>Vanaf 9 personen regelen we het graag persoonlijk — dan maken we er echt iets moois van. Bel ons even, dan denkt ${CONFIG.zaak.contactpersoon} met u mee.</p>
-        <a class="knop knop-goud" href="tel:${CONFIG.zaak.telefoonLink}">📞 Bel ${CONFIG.zaak.telefoonWeergave}</a>
+        <p>Vanaf 9 personen regelen we het graag persoonlijk, dan maken we er echt iets moois van. Bel ons even, dan denkt ${CONFIG.zaak.contactpersoon} met u mee.</p>
+        <a class="knop knop-goud" href="tel:${CONFIG.zaak.telefoonLink}">Bel ${CONFIG.zaak.telefoonWeergave}</a>
         <button type="button" class="terugknop" data-terug="3">‹ Terug</button>
       </div>`;
     }
 
     if (stap === 4) {
-      html += `<h3 class="widget-vraag">Bijna klaar — op welke naam mogen we noteren?</h3>
+      html += `<h3 class="widget-vraag">Bijna klaar: op welke naam mogen we noteren?</h3>
       <p class="samenvatting-regel">${BookingSystem.datumLang(keuze.datum)} · ${keuze.tijd} · ${keuze.personen} ${keuze.personen === 1 ? "persoon" : "personen"}</p>
       <form id="boeking-form" novalidate>
         <label for="bk-naam">Uw naam</label>
@@ -205,7 +205,7 @@ const BookingWidget = (() => {
         <div class="sms-preview">
           <p class="sms-label">Dit ontvangt uw gast direct per SMS of WhatsApp:</p>
           <div class="sms-bubbel">${smsPreview(b)}</div>
-          <p class="sms-herinnering">⏰ En 3 uur van tevoren gaat er automatisch nog een herinnering uit — daar blijven no-shows niet van over.</p>
+          <p class="sms-herinnering">En 3 uur van tevoren gaat er automatisch nog een herinnering uit. Daar blijven no-shows niet van over.</p>
         </div>
         <button type="button" class="terugknop" id="bk-opnieuw">Nog een tafel reserveren</button>
       </div>`;

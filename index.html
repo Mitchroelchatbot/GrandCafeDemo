@@ -3,123 +3,145 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Grand Café de Demo — het huiskamergevoel van de stad</title>
+  <title>Grand Café de Demo, het huiskamergevoel van de stad</title>
   <meta name="description" content="Grand Café de Demo in Eindhoven: lunch, borrel en diner. Reserveer direct online een tafel.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%231E3A2F'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23C9A227' font-family='Georgia'>D</text></svg>">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-  <!-- ===== Navigatie ===== -->
+  <!-- ===== Navigatie: een zware groene balk, de reserveerknop altijd in beeld ===== -->
   <header class="site-kop">
-    <a class="logo" href="#boven">Grand Café <em>de Demo</em></a>
-    <nav class="site-nav" aria-label="Hoofdnavigatie">
-      <a href="#kaart">De kaart</a>
-      <a href="#reserveren">Reserveren</a>
-      <a href="#praktisch">Praktisch</a>
-      <a href="#over-ons">Over ons</a>
+    <div class="container site-kop-binnen">
+      <a class="logo" href="#boven" aria-label="Grand Café de Demo, naar boven">Grand Café de Demo</a>
+      <nav class="site-nav" aria-label="Hoofdnavigatie">
+        <a href="#kaart">De kaart</a>
+        <a href="#reserveren">Reserveren</a>
+        <a href="#praktisch">Praktisch</a>
+        <a href="#over-ons">Over ons</a>
+      </nav>
       <a class="nav-bel" href="tel:+31401234567">040 - 123 45 67</a>
-    </nav>
+    </div>
   </header>
 
   <main id="boven">
 
-    <!-- ===== Hero ===== -->
+    <!-- ===== Hero: het gewelf als veld, de naam rust op de groene voet ===== -->
     <section class="hero">
-      <div class="foto-placeholder hero-foto" role="img" aria-label="Sfeerfoto interieur">
-        <span>FOTO: interieur bij avondlicht — messing bar, houten tafels, warme lampen, bruine leren banken</span>
-      </div>
-      <div class="hero-inhoud">
-        <p class="hero-boventitel">Grand Café</p>
-        <h1>de Demo</h1>
-        <p class="hero-tagline">Sinds altijd het huiskamergevoel van de stad</p>
-        <div class="hero-knoppen">
-          <a class="knop knop-goud" href="#reserveren">Reserveer een tafel</a>
-          <a class="knop knop-omlijnd" href="#kaart">Bekijk de kaart</a>
-          <a class="knop knop-omlijnd" href="tel:+31401234567">Bel ons</a>
+      <figure class="hero-foto" data-slot="hero" data-alt="Uw eigen interieur bij avondlicht: messing bar, houten tafels, warme lampen, bruine leren banken" role="img" aria-label="Sfeerfoto interieur">
+        <img src="images/vault-cafe-central-vienna-wien-1920.jpg" width="1920" height="1295" alt="Beschilderd gewelf met bollampen boven de zaal" fetchpriority="high" style="object-position: 50% 92%">
+      </figure>
+      <div class="hero-voet">
+        <div class="container hero-raster">
+          <h1>Grand Café de Demo</h1>
+          <div class="hero-rechts">
+            <p class="lead hero-tagline">Sinds altijd het huiskamergevoel van de stad</p>
+            <div class="hero-knoppen">
+              <a class="knop knop-goud" href="#reserveren">Reserveer een tafel</a>
+              <a class="knop knop-omlijnd" href="#kaart">Bekijk de kaart</a>
+              <a class="hero-bel" href="tel:+31401234567">Bel ons</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ===== De kaart ===== -->
-    <section id="kaart" class="sectie">
-      <div class="sectie-binnen">
-        <h2>De kaart</h2>
-        <p class="sectie-intro">Eerlijke klassiekers, met liefde bereid. <span class="label-v">V</span> = vegetarisch · <span class="label-gv">GV</span> = glutenvrij</p>
+    <section id="kaart" class="sectie kaart">
+      <div class="container">
+        <div class="kop-blok kop-gesplitst">
+          <h2>De kaart</h2>
+          <p class="lead">Eerlijke klassiekers, met liefde bereid. <span class="label-v">V</span> is vegetarisch, <span class="label-gv">GV</span> is glutenvrij.</p>
+        </div>
+        <figure class="zaal-foto" data-slot="zaal" data-alt="Uw eigen bar of tap, breed in beeld">
+          <img src="images/tireuses-a-biere-aux-amis-reunis-a-tournai-be-dscf8335-1920.jpg" width="1920" height="1323" alt="Drie beschilderde biertaps op een zinken toog" loading="lazy" style="object-position: 50% 30%">
+        </figure>
+        <p class="bijschrift">Van de tap: fluitje, vaasje of het seizoensbier van de wisseltap.</p>
         <div id="kaart-inhoud" class="kaart-kolommen"></div>
       </div>
     </section>
 
     <!-- ===== Reserveren ===== -->
     <section id="reserveren" class="sectie sectie-groen">
-      <div class="sectie-binnen smal">
-        <h2>Reserveer een tafel</h2>
-        <p class="sectie-intro">In een paar tikken geregeld — u ontvangt direct een bevestiging.</p>
-        <div id="boeking-widget" class="boeking-widget" aria-live="polite"></div>
-        <p class="reserveren-noot">Liever even bellen? <a href="tel:+31401234567">040 - 123 45 67</a></p>
-      </div>
-    </section>
-
-    <!-- ===== Praktisch ===== -->
-    <section id="praktisch" class="sectie">
-      <div class="sectie-binnen">
-        <h2>Praktisch</h2>
-        <div class="praktisch-kolommen">
-          <div class="praktisch-blok">
-            <h3>Openingstijden</h3>
-            <div id="openingstijden"></div>
-          </div>
-          <div class="praktisch-blok">
-            <h3>Adres &amp; contact</h3>
-            <p>Demostraat 1<br>5611 AB Eindhoven</p>
-            <p><a href="tel:+31401234567">040 - 123 45 67</a></p>
-          </div>
-          <div class="praktisch-blok">
-            <h3>Parkeren &amp; bereikbaarheid</h3>
-            <p>Parkeergarage De Wal op 3 minuten lopen. Fietsenrekken voor de deur. Op straat betaald parkeren tot 21:00.</p>
-            <p>Vanaf station Eindhoven Centraal is het 10 minuten wandelen door het centrum.</p>
-          </div>
+      <div class="container reserveren-raster">
+        <div class="reserveren-kop">
+          <h2>Reserveer een tafel</h2>
+          <p class="lead">In een paar tikken geregeld: u ontvangt direct een bevestiging.</p>
+          <p class="reserveren-noot">Liever even bellen? <a href="tel:+31401234567">040 - 123 45 67</a></p>
         </div>
+        <div id="boeking-widget" class="boeking-widget" aria-live="polite"></div>
       </div>
     </section>
 
     <!-- ===== Over ons ===== -->
-    <section id="over-ons" class="sectie sectie-creme">
-      <div class="sectie-binnen over-ons">
-        <div class="foto-placeholder over-foto" role="img" aria-label="Sfeerfoto terras">
-          <span>FOTO: zonneterras aan de voorkant — rieten stoelen, marmeren tafeltjes, luifel met belettering</span>
-        </div>
-        <div>
-          <h2>Over ons</h2>
-          <p>Al generaties lang schuift de stad bij ons aan: voor de eerste koffie, een lange lunch of dat ene biertje dat er drie werden. Grote gebaren hoeft u bij ons niet te verwachten — wél een goede kaart, een warm welkom en een stoel waar u niet meer uit wilt.</p>
+    <section id="over-ons" class="sectie over-ons">
+      <div class="container over-raster">
+        <h2>Over ons</h2>
+        <p class="over-tekst">Al generaties lang schuift de stad bij ons aan: voor de eerste koffie, een lange lunch of dat ene biertje dat er drie werden. Grote gebaren hoeft u bij ons niet te verwachten, wél een goede kaart, een warm welkom en een stoel waar u niet meer uit wilt.</p>
+      </div>
+    </section>
+
+    <!-- ===== Praktisch ===== -->
+    <section id="praktisch" class="sectie praktisch">
+      <div class="container praktisch-raster">
+        <figure class="praktisch-foto" data-slot="terras" data-alt="Uw zonneterras aan de voorkant: rieten stoelen, marmeren tafeltjes, luifel met belettering">
+          <img src="images/barhocker-fcm-1280.jpg" width="1280" height="1629" alt="Een rij gebogen barkrukken langs de toog" loading="lazy" style="object-position: 50% 50%">
+        </figure>
+        <div class="praktisch-inhoud">
+          <h2>Praktisch</h2>
+          <div class="praktisch-blok tijden-blok">
+            <h3>Openingstijden</h3>
+            <div id="openingstijden"></div>
+          </div>
+          <div class="praktisch-duo">
+            <div class="praktisch-blok">
+              <h3>Adres &amp; contact</h3>
+              <p>Demostraat 1<br>5611 AB Eindhoven</p>
+              <p><a href="tel:+31401234567">040 - 123 45 67</a></p>
+            </div>
+            <div class="praktisch-blok">
+              <h3>Parkeren &amp; bereikbaarheid</h3>
+              <p>Parkeergarage De Wal op 3 minuten lopen. Fietsenrekken voor de deur. Op straat betaald parkeren tot 21:00.</p>
+              <p>Vanaf station Eindhoven Centraal is het 10 minuten wandelen door het centrum.</p>
+            </div>
+          </div>
+          <a class="knop knop-groen-omlijnd" href="#reserveren">Reserveer een tafel</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ===== Footer ===== -->
+  <!-- ===== Footer: één slotzin groot, de rest eronder ===== -->
   <footer class="site-voet">
-    <p class="voet-naam">Grand Café de Demo · Demostraat 1, Eindhoven · <a href="tel:+31401234567">040 - 123 45 67</a></p>
-    <p class="voet-hostly">Grand Café de Demo is de demozaak van Mr. Hostly. Dit kan jouw zaak zijn → <a href="https://mrhostly.nl">mrhostly.nl</a></p>
-    <button id="demo-reset" class="reset-knop" type="button" title="Demo opnieuw starten" aria-label="Demo opnieuw starten">↺</button>
+    <div class="container voet-binnen">
+      <p class="voet-hostly">Grand Café de Demo is de demozaak van Mr. Hostly. Dit kan jouw zaak zijn: <a href="https://mrhostly.nl">mrhostly.nl</a></p>
+      <div class="voet-rij">
+        <p class="voet-naam">Grand Café de Demo<br>Demostraat 1, Eindhoven<br><a href="tel:+31401234567">040 - 123 45 67</a></p>
+        <p class="voet-credits" data-credits>Foto’s: <a href="https://commons.wikimedia.org/wiki/File:Vault_Caf%C3%A9_Central_Vienna_Wien.jpg">Jebulon</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Tireuses_%C3%A0_bi%C3%A8re_Aux_Amis_R%C3%A9unis_%C3%A0_Tournai,_BE_(DSCF8335).jpg">Trougnouf</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Barhocker_(fcm).jpg">Frank C. Müller, Baden-Baden</a> (CC BY-SA 4.0), via Wikimedia Commons</p>
+      </div>
+    </div>
+    <button id="demo-reset" class="reset-knop" type="button" title="Demo opnieuw starten" aria-label="Demo opnieuw starten">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+    </button>
   </footer>
 
-  <div id="demo-toast" class="demo-toast" hidden>Demo is vers gestart — alle proefboekingen zijn gewist.</div>
+  <div id="demo-toast" class="demo-toast" role="status" hidden>Demo is vers gestart: alle proefboekingen zijn gewist.</div>
 
   <!-- ===== Sticky duimbalk (mobiel) ===== -->
   <nav class="duimbalk" aria-label="Snelkeuze">
-    <a href="#reserveren"><span class="duim-icoon">🗓</span>Reserveer</a>
-    <a href="#kaart"><span class="duim-icoon">🍽</span>Menu</a>
-    <a href="tel:+31401234567"><span class="duim-icoon">📞</span>Bel</a>
+    <a href="#reserveren"><svg class="duim-icoon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>Reserveer</a>
+    <a href="#kaart"><svg class="duim-icoon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Menu</a>
+    <a href="tel:+31401234567"><svg class="duim-icoon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Bel</a>
   </nav>
 
   <!-- ===== Digitale gastheer ===== -->
   <button id="gastheer-toggle" class="gastheer-toggle" type="button" aria-expanded="false" aria-controls="gastheer-paneel">
-    <span class="toggle-open" aria-hidden="true">🤵</span>
-    <span class="toggle-dicht" aria-hidden="true">✕</span>
+    <span class="toggle-open" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span>
+    <span class="toggle-dicht" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
     <span class="toggle-tekst">Vraag het de gastheer</span>
   </button>
 
@@ -127,15 +149,15 @@
     <header class="gastheer-kop">
       <div>
         <strong>Digitale gastheer</strong>
-        <span class="gastheer-status">Grand Café de Demo · altijd wakker</span>
+        <span class="gastheer-status">Grand Café de Demo, altijd wakker</span>
       </div>
-      <button id="gastheer-sluit" type="button" aria-label="Sluiten">✕</button>
+      <button id="gastheer-sluit" type="button" aria-label="Sluiten"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
     </header>
     <div id="gastheer-berichten" class="gastheer-berichten"></div>
     <div id="gastheer-chips" class="gastheer-chips"></div>
     <form id="gastheer-form" class="gastheer-form">
       <input id="gastheer-invoer" type="text" placeholder="Stel uw vraag…" aria-label="Uw vraag" autocomplete="off">
-      <button type="submit" aria-label="Versturen">➤</button>
+      <button type="submit" aria-label="Versturen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
     </form>
   </div>
 
@@ -143,5 +165,7 @@
   <script src="js/booking.js"></script>
   <script src="js/host.js"></script>
   <script src="js/app.js"></script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+  document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>
 </html>

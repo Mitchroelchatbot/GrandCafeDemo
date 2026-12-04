@@ -125,7 +125,7 @@ const Gastheer = (() => {
       bericht(
         `Genoteerd, ${naam.split(" ")[0]}! ${BookingSystem.datumLang(datum).charAt(0).toUpperCase() + BookingSystem.datumLang(datum).slice(1)} om ${tijd}, ${n} ${n === 1 ? "persoon" : "personen"}. Ik verheug me er nu al op.` +
         `<div class="sms-bubbel in-chat">${sms}</div>` +
-        `<span class="sms-herinnering">⏰ 3 uur van tevoren sturen we automatisch nog een herinnering.</span>`
+        `<span class="sms-herinnering">3 uur van tevoren sturen we automatisch nog een herinnering.</span>`
       );
     });
   }

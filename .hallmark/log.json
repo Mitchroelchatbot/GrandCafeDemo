@@ -1,0 +1,35 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Bento Grid",
+  "theme": "brand",
+  "axes": "light/high-contrast-serif/chromatic-gold",
+  "hero": "Ledge",
+  "nav": "slab",
+  "footer": "statement",
+  "imagery": "photographs, library 3, natural",
+  "photos": [
+   "Vault Café Central Vienna Wien.jpg",
+   "Tireuses à bière Aux Amis Réunis à Tournai, BE (DSCF8335).jpg",
+   "Barhocker (fcm).jpg"
+  ],
+  "entry": "hero ledge",
+  "fingerprint": "light/high-contrast-serif/chromatic-gold/ledge/slab/statement",
+  "sections": [
+   "Hero",
+   "Bento (menu, taps photo as opener)",
+   "Band (booking form)",
+   "Statement (about)",
+   "Split (hours, address, photo)",
+   "Footer statement"
+  ],
+  "signature": "the painted vault over the name on the green ledge",
+  "waived": [
+   "77"
+  ],
+  "prompt": "grand cafe demo restaurant site, book a table",
+  "date": "2026-12-04"
+ }
+]
